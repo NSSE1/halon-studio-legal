@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HALON Studio — Privacy Policy & Data Deletion</title>
+  <style>
+    :root {
+      --bg: #0A0A0C;
+      --surface: #151517;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #F2F2F4;
+      --muted: #A1A1AA;
+      --accent: #E5A93C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 80px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+    p, li {
+      color: #D4D4D8;
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 10px;
+    }
+    li:last-child, p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .highlight {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      color: #E4E4E7;
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">HALON Studio · Legal</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">App: HALON Studio (com.halon.studio) · Effective Date: April 2026</div>
+    </header>
+
+    <section>
+      <h2>1. Local-First Photo Privacy</h2>
+      <p class="highlight">
+        All photo editing, 16-bit RAW development, 3D depth estimation, object removal, restoration,
+        and 48 MP exports run 100% locally on your device.
+      </p>
+      <p>
+        Your photographs, editing stacks, masks, and exported images are <strong>never uploaded</strong>
+        to HALON servers, never shared with third parties, and never used to train AI or machine learning models.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Optional Account Data (Firebase Authentication)</h2>
+      <p>
+        Creating an account or signing in via Google or Email is strictly optional. If you choose to sign in,
+        we process only the minimum account identifiers necessary to provide authentication and sync preferences:
+      </p>
+      <ul>
+        <li>Unique User Identifier (Firebase UID)</li>
+        <li>Email address</li>
+        <li>Display name (if provided by your sign-in provider)</li>
+      </ul>
+      <p>
+        Authentication is powered by Google Firebase Authentication, and all account data is encrypted in transit using HTTPS/TLS.
+        We do not sell your personal information or display third-party behavioral advertising.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. On-Demand Offline AI Engines</h2>
+      <p>
+        Optional AI engine packages (such as <em>HALON DEPTH</em>, <em>HALON ERASE PRO</em>, <em>HALON RESTORE</em>,
+        and <em>HALON FACE RESTORE</em>) are downloaded directly to your device's private local storage over HTTPS
+        only when you explicitly request them. Once downloaded, they execute completely offline on your device and
+        can be deleted at any time from <strong>Settings &rarr; On-Demand Engines</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Metadata, EXIF &amp; Location Protection</h2>
+      <p>
+        HALON Studio gives you full local control over image metadata during export, including options to
+        <strong>Keep EXIF</strong> or <strong>Strip GPS Location</strong> before saving or sharing images.
+        HALON Studio does not collect, track, or transmit your device's GPS location.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Device Permissions</h2>
+      <ul>
+        <li><strong>Photo Picker / Media Selection:</strong> Used solely to open photos you explicitly select and save exported edits to your gallery.</li>
+        <li><strong>Camera (optional):</strong> Used only when you actively choose to capture a photo or scan a HALON Recipe QR code inside the app.</li>
+        <li><strong>Internet Access:</strong> Used only for optional sign-in (Firebase Authentication) and downloading optional on-demand AI model packages.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Security &amp; Diagnostics</h2>
+      <p>
+        HALON Studio stores project edit histories locally on your device in an internal database.
+        The app includes on-device runtime integrity protection to guard against tampering and unauthorized modification;
+        this check operates without collecting your photographs or personal media.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        HALON Studio is not directed to children under the age of 13, and we do not knowingly collect
+        personal information from children under 13. If you believe a child has provided account information,
+        please contact us immediately so we can delete it.
+      </p>
+    </section>
+
+    <section id="delete-account">
+      <h2>8. Account &amp; Data Deletion</h2>
+      <p>
+        You may delete your HALON Studio account and associated cloud authentication data at any time using either method:
+      </p>
+      <ul>
+        <li><strong>In-App:</strong> Open HALON Studio &rarr; <strong>Settings &rarr; Account &rarr; Delete Account</strong>.</li>
+        <li><strong>By Email:</strong> Send a request from your registered email address to
+          <a href="privacy@retroselfie.me">support@halon.studio</a> with the subject line
+          <em>"HALON Studio Account Deletion Request"</em>.</li>
+      </ul>
+      <p>
+        <strong>What is deleted:</strong> Your Firebase Authentication account (UID, email address, display name)
+        and any synced account preferences are permanently deleted within <strong>7 days</strong> of verification.
+        Local photos and edits stored on your device remain solely under your control and are never stored on our servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time (for example, when optional Google Play subscriptions
+        are introduced in future releases). Any updates will be published on this page with an updated effective date.
+      </p>
+      <p>
+        For privacy questions or data requests, contact:
+        <a href="mailto:privacy@retroselfie.me">support@halon.studio</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 HALON Studio · Local-First Mobile Darkroom
+    </footer>
+  </div>
+</body>
+</html>
